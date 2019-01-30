@@ -16,7 +16,7 @@ Some seed sowing bots developed by other institutes and commercial companies are
    condition, soil sensors for drip irrigation in rain feed areas.
    ![Multipurpose bot](https://www.semanticscholar.org/paper/Multipurpose-autonomous-agricultural-robot-Sowjanya-Sindhu/de4ba7d00d5e93045127cf8ee423194fdcb5cbc9/figure/1)\
 3. Tetrix seed sowing robot\
-   https://github.com/h-division-2018-2019-even/Repo-8/issues/1#issue-404805463
+   ![Fig. 2 TETRIX seed sowing bot[2]](https://github.com/h-division-2018-2019-even/Repo-8/issues/1#issue-404805463)\
    A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The two 
    parts at the sides create a small trench for the seeds to be planted in. The bot is remote controlled. A standard 
    servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind the 
