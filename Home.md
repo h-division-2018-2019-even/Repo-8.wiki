@@ -14,33 +14,38 @@ Some seed sowing bots developed by other institutes and commercial companies are
    irrigation systems.  These robots are used to reduce human intervention, ensuring proper irrigation and efficient
    utilization of resources. \These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil 
    condition, soil sensors for drip irrigation in rain feed areas.
-   ![Multipurpose bot](https://www.semanticscholar.org/paper/Multipurpose-autonomous-agricultural-robot-Sowjanya-Sindhu/de4ba7d00d5e93045127cf8ee423194fdcb5cbc9/figure/1)
+   ![Multipurpose bot](https://www.semanticscholar.org/paper/Multipurpose-autonomous-agricultural-robot-Sowjanya-Sindhu/de4ba7d00d5e93045127cf8ee423194fdcb5cbc9/figure/1)\
+3. Tetrix seed sowing robot\
+   A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The two 
+   parts at the sides create a small trench for the seeds to be planted in. The bot is remote controlled. A standard 
+   servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind the 
+   mechanism and are dropped as the robot moves along. 
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
-DC motor\
+1.DC motor\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
    wheels connected to the robot.\
-Battery\
+2.Battery\
    Battery is used to supply power to the dc motors and controllers.\A 12v dc battery is used
    for our robot for drining dc motors.\A 5 volt supply is used by the controller and for driving
    relays.\
-Arduino\
+3.Arduino\
    An easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a 
    button,or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something 
    online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do 
    so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.\
    (courtesy : https://www.arduino.cc/en/guide/introduction)
 \
-Motor controller\
+4.Motor controller\
    A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance 
    of an electric motor. A motor controller might include a manual or automatic means for starting and stopping the 
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
    and protecting against overloads and faults.\
    (courtesy : https://en.wikipedia.org/wiki/Motor_controller)
 \
-Spur Gears and\
+5.Spur Gears and\
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
-#Sensors\
+6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\
 
  
