@@ -57,6 +57,7 @@ Some seed sowing bots developed by other institutes and commercial companies are
    |1|DC Motor [electronic]|converts electrical energy into mechanical energy|[https://www.electricaleasy.com](https://www.electricaleasy.com)|
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
+   |4|Sensors [electronic]|
 
  
    
