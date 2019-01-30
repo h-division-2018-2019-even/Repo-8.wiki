@@ -17,28 +17,28 @@ Some seed sowing bots developed by other institutes and commercial companies are
    ![Multipurpose bot](https://www.semanticscholar.org/paper/Multipurpose-autonomous-agricultural-robot-Sowjanya-Sindhu/de4ba7d00d5e93045127cf8ee423194fdcb5cbc9/figure/1)
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
-###DC motor\
+DC motor\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
    wheels connected to the robot.\
-###Battery\
+Battery\
    Battery is used to supply power to the dc motors and controllers.\A 12v dc battery is used
    for our robot for drining dc motors.\A 5 volt supply is used by the controller and for driving
    relays.\
-#Arduino\
+Arduino\
    An easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a 
    button,or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something 
    online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do 
    so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.\
    (courtesy : https://www.arduino.cc/en/guide/introduction)
 \
-#Motor controller\
+Motor controller\
    A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance 
    of an electric motor. A motor controller might include a manual or automatic means for starting and stopping the 
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
    and protecting against overloads and faults.\
    (courtesy : https://en.wikipedia.org/wiki/Motor_controller)
 \
-#Spur Gears and\
+Spur Gears and\
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
 #Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\
