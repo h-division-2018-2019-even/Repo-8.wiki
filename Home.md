@@ -55,8 +55,9 @@ Some seed sowing bots developed by other institutes and commercial companies are
    |sl.No.|Components Used|Mechanism/working principle identified|Links|
    |:-------|:-------------|:----------------------------|:---------|
    |1|DC Motor [electronic]|converts electrical energy into mechanical energy|[https://www.electricaleasy.com](https://www.electricaleasy.com)|
-  |:-------|:-------------|:----------------------------|:---------|
+  
     |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
+|:-------|:-------------|:----------------------------|:---------|
  
    
 
