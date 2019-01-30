@@ -17,10 +17,10 @@ Some seed sowing bots developed by other institutes and commercial companies are
    ![Multipurpose bot](https://www.semanticscholar.org/paper/Multipurpose-autonomous-agricultural-robot-Sowjanya-Sindhu/de4ba7d00d5e93045127cf8ee423194fdcb5cbc9/figure/1)
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
-#DC motor\
+###DC motor\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
    wheels connected to the robot.\
-#Battery\
+###Battery\
    Battery is used to supply power to the dc motors and controllers.\A 12v dc battery is used
    for our robot for drining dc motors.\A 5 volt supply is used by the controller and for driving
    relays.\
