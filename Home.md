@@ -5,7 +5,7 @@
 Some seed sowing bots developed by other institutes and commercial companies are as follows - 
 1. Automated seed sowing robot
    Mass produced by nevon projects to help provide prototype to other institutes.
-   ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg | width=100)
+   ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
 
 
 
