@@ -47,7 +47,12 @@ Some seed sowing bots developed by other institutes and commercial companies are
 5.Spur Gears and\
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
 6.Sensors\
-   These are some extra items that can be used to make the Bot more compatible and user friendly.\
+   These are some extra items that can be used to make the Bot more compatible and user friendly.\\
+ 
+                        Table 1 Information collected by various sources\
+   |sl.No.|Components Used|Mechanism/working principle identified|Links|
+   |:-------|:-------------|:----------------------------|:---------|
+   |1|DC Motor [electronic]|converts electrical energy into mechanical energy|[mechanism](https://www.electricaleasy.com)|
 
  
    
