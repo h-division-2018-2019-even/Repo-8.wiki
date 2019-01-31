@@ -45,7 +45,7 @@ Some seed sowing bots developed by other institutes and commercial companies are
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
 6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
-## Block diagram of the machine
+#### Block diagram of the machine
 
 
                         Table 1 Information collected from various sources\
