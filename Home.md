@@ -59,8 +59,7 @@ Some seed sowing bots developed by other institutes and commercial companies are
 
 Reference:
 
-1.https://www.arduino.cc/en/guide/introduction
-
+1.https://www.arduino.cc/en/guide/introduction\
 2.https://en.wikipedia.org/wiki/Motor_controller
 
 
