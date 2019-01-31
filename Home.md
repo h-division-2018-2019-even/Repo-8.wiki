@@ -34,14 +34,12 @@ Some seed sowing bots developed by other institutes and commercial companies are
    An easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a 
    button,or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something 
    online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do 
-   so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.\
-   [1] \
+   so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[1] \
 4.Motor controller\
    A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance 
    of an electric motor. A motor controller might include a manual or automatic means for starting and stopping the 
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
-   and protecting against overloads and faults.\
-   [2] 
+   and protecting against overloads and faults.\[2]
 \
 5.Spur Gears and\
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
@@ -57,6 +55,8 @@ Some seed sowing bots developed by other institutes and commercial companies are
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
    |4|Sensors [electronic]|
+
+
 Reference:
 1.https://www.arduino.cc/en/guide/introduction
 
