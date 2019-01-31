@@ -49,7 +49,7 @@ Some seed sowing bots developed by other institutes and commercial companies are
 6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
  
-                        Table 1 Information collected by various sources\
+                        Table 1 Information collected from various sources\
 
 
    |sl.No.|Components Used|Mechanism/working principle identified|Links|
@@ -58,6 +58,8 @@ Some seed sowing bots developed by other institutes and commercial companies are
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
    |4|Sensors [electronic]|
+Reference:
+
 
  
    
