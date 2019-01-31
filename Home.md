@@ -46,6 +46,8 @@ Some seed sowing bots developed by other institutes and commercial companies are
 6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
 #### Block diagram of the machine
+https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
+
 
 
                         Table 1 Information collected from various sources\
