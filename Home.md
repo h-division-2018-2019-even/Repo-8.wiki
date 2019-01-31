@@ -41,7 +41,7 @@ Some seed sowing bots developed by other institutes and commercial companies are
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
    and protecting against overloads and faults.\[2]
 \
-5.Spur Gears and\
+5.Spur Gears\
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
 6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
