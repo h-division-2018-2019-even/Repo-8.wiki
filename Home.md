@@ -12,10 +12,10 @@ Some seed sowing bots developed by other institutes and commercial companies are
 2. Bluetooth connected Multipurpose autonomous agricultural robot\
    This robot can be controlled through Bluetooth for ploughing, seeding and
    irrigation systems.  These robots are used to reduce human intervention, ensuring proper irrigation and efficient
-   utilization of resources. \These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil 
+   utilization of resources.\ 
+   These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil 
    condition, soil sensors for drip irrigation in rain feed areas.
-   ![Multipurpose bot](https://www.semanticscholar.org/paper/Multipurpose-autonomous-agricultural-robot-Sowjanya-Sindhu/de4ba7d00d5e93045127cf8ee423194fdcb5cbc9/figure/1)\)
-   3. Tetrix seed sowing robot\
+3. Tetrix seed sowing robot\
   ![TETRIX seed sowing bot](https://github.com/h-division-2018-2019-even/Repo-8/issues/1#issue-404805463)
    A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The two 
    parts at the sides create a small trench for the seeds to be planted in. The bot is remote controlled. A standard 
