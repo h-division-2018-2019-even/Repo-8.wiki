@@ -4,7 +4,7 @@
 Common solutions incude Sowing by hand, sowing by tractors or sowing by man powered machines\
 
     MAN POWERED RICE SOWING MACHINE
-   ![Man made rice sowing machine in tamil nadu](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-
+   ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-
 500x500.jpg)   
 
     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
