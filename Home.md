@@ -68,6 +68,10 @@ Reference:
 
 3.https://www.youtube.com/watch?v=rI8dLB3Z3bc
 
+
+## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
+EXCAVATORS
+![workingof excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
  
    
 
