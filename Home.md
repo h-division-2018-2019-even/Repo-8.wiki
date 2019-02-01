@@ -1,8 +1,14 @@
 # SEED SOWING BOT
 ### UNIVERSITY OF AGRI SCIENCE HAS GIVEN A PROJECT TO KLETECH UNIVERSITY STUDENTS FOR A SEED SOWING MACHINE WHICH CAN BE CONTROLLED REMOTELY.
 ## EXISTING SOLUTIONS - 
-   Common solutions incude Sowing by hand, sowing by tractors or sowing by man powered machines\
-   ![Man made rice sowing machine in tamil nadu](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
+Common solutions incude Sowing by hand, sowing by tractors or sowing by man powered machines\
+
+    MAN POWERED RICE SOWING MACHINE
+   ![Man made rice sowing machine in tamil nadu](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-
+500x500.jpg)   
+
+    SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
 ## SOME DIY PROJECTS -
 Some seed sowing bots developed by other institutes and commercial companies are as follows - 
 1. Automated seed sowing robot\
