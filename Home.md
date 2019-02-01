@@ -71,7 +71,8 @@ Reference:
 
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
 EXCAVATORS
-![workingof excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
+![working of excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
+Principle - Hydraulic pumps drive the system through the power of the engine which are transmitted to the hydraulic motors, hydraulic cylinders and other actuators, which then action to promote the work to complete a variety of jobs.
  
    
 
