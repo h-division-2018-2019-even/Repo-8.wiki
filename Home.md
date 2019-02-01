@@ -4,8 +4,7 @@
 Common solutions incude Sowing by hand, sowing by tractors or sowing by man powered machines\
 
     MAN POWERED RICE SOWING MACHINE
-   ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-
-500x500.jpg)   
+   ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
 
     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
