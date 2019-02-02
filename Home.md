@@ -75,8 +75,8 @@ Table 2 Hints and Ideas that can be helpful for making seed sowing bot\
 
     Table 2 Hints and Ideas that can be helpful for making seed sowing bot\
 
-    |sl.No.| Observation |Conclusion|
-|:-------|:-------------|:----------------------------|:---------|
+|sl.No.| Observation |Conclusion|
+|:-------|:-------------|:----------------------------|
 |1|Tractors operated in fields have heavy base|Heavy base is required for our bot to make it stable|
 |2|Tractors operated in fields have ridges on their wheels|Ridged wheels are required for smooth operation of the bot in farms|
 |3|Tractors have strong claw-like structure|Bot should have strong claw-like structure for low level earth moving operation|
