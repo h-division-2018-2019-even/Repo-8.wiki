@@ -64,8 +64,7 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
    |1|DC Motor [electronic]|converts electrical energy into mechanical energy|[https://www.electricaleasy.com](https://www.electricaleasy.com)|
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
-   |4|Sensors [electronic]|
-
+   |4|Sensors [electronic]|mainly used to detect obstacles in the path of its motion|https://www.azosensors.com/article.aspx?ArticleID=339|
 #### Circuit Design
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)[3]
 
