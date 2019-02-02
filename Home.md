@@ -16,7 +16,10 @@ Mass produced by nevon projects to help provide prototype to other institutes.
    NEVON'S BOT
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
 It has a major disadvantage that it does not actually sow the seeds but lays them on the ground.
-2. Bluetooth connected Multipurpose autonomous agricultural robot\
+2. Bluetooth connected Multipurpose autonomous agricultural robot
+
+![](https://github.com/h-division-2018-2019-even/Repo-8/issues/3#issue-405960181)
+
    This robot can be controlled through Bluetooth for ploughing, seeding and
    irrigation systems.  These robots are used to reduce human intervention, ensuring proper irrigation and efficient
    utilization of resources.\ 
