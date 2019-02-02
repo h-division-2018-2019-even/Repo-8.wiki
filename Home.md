@@ -12,7 +12,7 @@ Common solutions incude Sowing by hand, sowing by tractors or sowing by man powe
 Some seed sowing bots developed by other institutes and commercial companies are as follows - 
 1. Automated seed sowing robot\
 Mass produced by nevon projects to help provide prototype to other institutes.
-    NEVON'S BOT
+    Nevon's Bot
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
 It has a major disadvantage that it does not actually sow the seeds but lays them on the ground.
 2. Bluetooth connected Multipurpose autonomous agricultural robot\
@@ -29,8 +29,6 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
 1.DC motor\
-
-![](https://www.robomart.com/image/cache/catalog/RM0392/60-rpm-center-shaft-metal-gear-dc-motor-for-arduino-raspberry-pi-robotics-center-shaft-dc-gear-motors-rm0392-by-robomart-a17156-500x500.jpg)\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
    wheels connected to the robot.\
 2.Battery\
@@ -72,8 +70,11 @@ EXCAVATORS
 ![working of excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
 Principle - Hydraulic pumps drive the system through the power of the engine which are transmitted to the hydraulic motors, hydraulic cylinders and other actuators, which then action to promote the work to complete a variety of jobs.
 
-                             Table 2 Hints and Ideas that can be helpful for making seed sowing bot\
-    |sl.No.| Observation |Mechanism/working principle identified|Links|
+Table 2 Hints and Ideas that can be helpful for making seed sowing bot\
+
+    |sl.No.| Observation |kugukgk|Links|
+|:-------|:-------------|:----------------------------|:---------|
+
 
 
 Reference:
