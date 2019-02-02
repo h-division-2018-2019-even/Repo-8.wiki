@@ -66,10 +66,10 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
    |4|Sensors [electronic]|
 
 #### Circuit Design
-![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)
+![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)[3]
 
 #### Block diagram of the machine
-https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
+https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590[4]
 
 
 
@@ -96,9 +96,9 @@ Reference:
 
 2.https://en.wikipedia.org/wiki/Motor_controller
 
-3.https://www.youtube.com/watch?v=rI8dLB3Z3bc
- 
-   
+3.http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
+
+4.
 
 
 
