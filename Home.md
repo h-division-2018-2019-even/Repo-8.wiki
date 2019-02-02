@@ -69,7 +69,7 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)[3]
 
 #### Block diagram of the machine
-https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590[4]
+https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
 
 
 
@@ -80,12 +80,32 @@ Principle - Hydraulic pumps drive the system through the power of the engine whi
 
     Table 2 : Hints and Ideas that can be helpful for making seed sowing bot
 
-|sl.No.| Observation |Conclusion|
-|:-------|:-------------|:----------------------------|
+|Sl.No.| Observation |Conclusion|
+|:--|:----------------------------------------|:----------------------------|
 |1|Tractors operated in fields have heavy base|Heavy base is required for our bot to make it stable|
 |2|Tractors operated in fields have ridges on their wheels|Ridged wheels are required for smooth operation of the bot in farms|
 |3|Tractors have strong claw-like structure|Bot should have strong claw-like structure for low level earth moving operation|
 |4|Electronic Robots operated both on dc/ac have voltage regulators|Voltage regulators are needed in our bot to stabilze the voltage|
+|5|IR(Infrared) sensors present in electronic toy cars are used to detect obstacles in its path| Our  bot need IR sensors to detect obstacles in it path to avoid damage to it|
+
+
+Table 3 : Cost Estimation
+
+|Sl.No.| Item |Estimated Cost in Rupees|
+|:--|:----------------------------------------|:---------------|
+|1|Arduino kit| 2100.00|
+|2|Spur Gear|350.00|
+|3|Seed Bucket|20.00|
+|4|Microcontroller|250.00|
+|5|IR sensor|150.00|
+|6|Motor Controller|150.00|
+|7|12V 3A-h DC supply|970.00|
+||||###Total 3990.00|
+
+
+
+
+
 
 
 
@@ -98,7 +118,6 @@ Reference:
 
 3.http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
 
-4.
 
 
 
