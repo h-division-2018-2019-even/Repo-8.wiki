@@ -9,7 +9,7 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 
 
 
-|slno.|Questions|Answers|category|
+|Slno.|Questions|Answers|category|
 |:-----|:----------|:-----------|:---------|
 |1|On what type of soil should the robot be used? | Five different types of seed should be used.|objective|
 |2|To what extent should it be user friendly? |Any layman person should be able to use it.|objective|
