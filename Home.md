@@ -68,8 +68,10 @@ https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
    |4|Sensors [electronic]|
+
 Circuit Design
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)
+
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
 EXCAVATORS
 ![working of excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
