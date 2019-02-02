@@ -30,7 +30,7 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
 1.DC motor\
 
-![](https://www.robomart.com/image/cache/catalog/RM0392/60-rpm-center-shaft-metal-gear-dc-motor-for-arduino-raspberry-pi-robotics-center-shaft-dc-gear-motors-rm0392-by-robomart-a17156-500x500.jpg)
+![](https://www.robomart.com/image/cache/catalog/RM0392/60-rpm-center-shaft-metal-gear-dc-motor-for-arduino-raspberry-pi-robotics-center-shaft-dc-gear-motors-rm0392-by-robomart-a17156-500x500.jpg)\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
    wheels connected to the robot.\
 2.Battery\
