@@ -55,6 +55,7 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
 6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
 
+
                         Table 1 Information collected from various sources
 
 
@@ -68,11 +69,6 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
 #### Circuit Design
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)[3]
 
-#### Block diagram of the machine
-https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
-
-
-
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
 EXCAVATORS
 ![working of excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
@@ -85,7 +81,7 @@ Principle - Hydraulic pumps drive the system through the power of the engine whi
 |1|Tractors operated in fields have heavy base|Heavy base is required for our bot to make it stable|
 |2|Tractors operated in fields have ridges on their wheels|Ridged wheels are required for smooth operation of the bot in farms|
 |3|Tractors have strong claw-like structure|Bot should have strong claw-like structure for low level earth moving operation|
-|4|Electronic Robots operated both on dc/ac have voltage regulators|Voltage regulators are needed in our bot to stabilze the voltage|
+|4|Electronic Robots operated both on dc/ac have voltage regulators|Voltage regulators are needed in our bot to so that the bot can be operated by a fixed output voltage|
 |5|IR(Infrared) sensors present in electronic toy cars are used to detect obstacles in its path| Our  bot need IR sensors to detect obstacles in it path to avoid damage to it|
 
 
