@@ -68,15 +68,15 @@ https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
    |4|Sensors [electronic]|
+Circuit Diagram
+
 
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
 EXCAVATORS
 ![working of excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
 Principle - Hydraulic pumps drive the system through the power of the engine which are transmitted to the hydraulic motors, hydraulic cylinders and other actuators, which then action to promote the work to complete a variety of jobs.
 
-Table 2 Hints and Ideas that can be helpful for making seed sowing bot\
-
-    Table 2 Hints and Ideas that can be helpful for making seed sowing bot\
+    Table 2 : Hints and Ideas that can be helpful for making seed sowing bot
 
 |sl.No.| Observation |Conclusion|
 |:-------|:-------------|:----------------------------|
