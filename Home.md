@@ -4,21 +4,28 @@
 Common solutions incude Sowing by hand, sowing by tractors or sowing by man powered machines\
 
     MAN POWERED RICE SOWING MACHINE
-   ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
+![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
 
     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
+
+
 ## SOME DIY PROJECTS -
+
 Some seed sowing bots developed by other institutes and commercial companies are as follows - 
+
 1. Automated seed sowing robot\
 Mass produced by nevon projects to help provide prototype to other institutes.
     
    NEVON'S BOT
-   ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
+   ![](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
+
 It has a major disadvantage that it does not actually sow the seeds but lays them on the ground.
+
 2. Bluetooth connected Multipurpose autonomous agricultural robot\
-   This robot can be controlled through Bluetooth for ploughing, seeding and
-   irrigation systems.  These robots are used to reduce human intervention, ensuring proper irrigation and efficient
+This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.\
+ 
+These robots are used to reduce human intervention, ensuring proper irrigation and efficient
    utilization of resources.\ 
    These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil 
    condition, soil sensors for drip irrigation in rain feed areas.
