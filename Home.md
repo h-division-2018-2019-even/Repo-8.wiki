@@ -100,7 +100,7 @@ Table 3 : Cost Estimation
 |5|IR sensor|150.00|
 |6|Motor Controller|150.00|
 |7|12V 3A-h DC supply|970.00|
-||||###Total 3990.00|
+|||Total         : 3990.00|
 
 
 
