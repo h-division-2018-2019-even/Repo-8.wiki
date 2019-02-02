@@ -9,50 +9,63 @@ Common solutions incude Sowing by hand, sowing by tractors or sowing by man powe
     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
 ## SOME DIY PROJECTS -
-Some seed sowing bots developed by other institutes and commercial companies are as follows - 
+Some seed sowing bots developed by other institutes and commercial companies are given as follows - 
 1. Automated seed sowing robot\
 Mass produced by nevon projects to help provide prototype to other institutes.
     
    NEVONS BOT
+
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
 It has a major disadvantage that it does not actually sow the seeds but lays them on the ground.
 2. Bluetooth connected Multipurpose autonomous agricultural robot
 
 ![](https://camo.githubusercontent.com/f99a24e725c7dbf7d91f7b1f031aef7905444c44/68747470733a2f2f692e7974696d672e636f6d2f76692f342d326e3473414a616d732f6d617872657364656661756c742e6a7067)
 
-   This robot can be controlled through Bluetooth for ploughing, seeding and
-   irrigation systems.  These robots are used to reduce human intervention, ensuring proper irrigation and efficient
-   utilization of resources.\ 
-   These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil 
-   condition, soil sensors for drip irrigation in rain feed areas.
+This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.These robots are used to reduce human intervention, ensuring proper irrigation and efficient utilization of resources.\
+These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil
+condition, soil sensors for drip irrigation in rain feed areas.
+
 3. Tetrix seed sowing robot\
-   A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The two 
-   parts at the sides create a small trench for the seeds to be planted in. The bot is remote controlled. A standard 
-   servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind the 
-   mechanism and are dropped as the robot moves along. 
+
+![](https://i.ytimg.com/vi/Vnj-umkTwO4/maxresdefault.jpg)
+
+A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The twoparts at the sides create a small trench for the seeds to be planted in.
+The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind themechanism and are dropped as the robot moves along.
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
-1.DC motor\
+1.DC motor
+\
+![](https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg)\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
    wheels connected to the robot.\
-2.Battery\
-   Battery is used to supply power to the dc motors and controllers.\A 12v dc battery is used
-   for our robot for drining dc motors.\A 5 volt supply is used by the controller and for driving
+2.Battery
+\
+![](https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png)\
+   Battery is used to supply power to the dc motors and controllers. A 12v dc battery is used
+   for oupr robot for drining dc motors. A 5 volt supply is used by the controller and for driving
    relays.\
-3.Arduino\
+3.Arduino
+\
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)\
    An easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a 
    button,or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something 
    online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do 
    so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[1] \
-4.Motor controller\
+4.Motor controller
+\
+![](https://i.ytimg.com/vi/o0zjkCtv1LM/hqdefault.jpg)\
    A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance 
    of an electric motor. A motor controller might include a manual or automatic means for starting and stopping the 
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
-   and protecting against overloads and faults.\[2]
+   and protecting against overloads and faults.\
 \
-5.Spur Gears\
+5.Spur Gears
+\
+http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400\
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
-6.Sensors\
+6.Sensors
+\
+http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
 
 
