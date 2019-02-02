@@ -12,7 +12,7 @@ Common solutions incude Sowing by hand, sowing by tractors or sowing by man powe
 Some seed sowing bots developed by other institutes and commercial companies are as follows - 
 1. Automated seed sowing robot\
 Mass produced by nevon projects to help provide prototype to other institutes.
-    Nevon's Bot
+    NEVON'S BOT
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
 It has a major disadvantage that it does not actually sow the seeds but lays them on the ground.
 2. Bluetooth connected Multipurpose autonomous agricultural robot\
