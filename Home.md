@@ -54,23 +54,24 @@ It has a major disadvantage that it does not actually sow the seeds but lays the
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
 6.Sensors\
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
-#### Block diagram of the machine
-https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
+
+                        Table 1 Information collected from various sources
 
 
-
-                        Table 1 Information collected from various sources\
-
-
-   |sl.No.|Components Used|Mechanism/working principle identified|Links|
+   |Sl.No.|Components Used|Mechanism/working principle identified|Links|
    |:-------|:-------------|:----------------------------|:---------|
    |1|DC Motor [electronic]|converts electrical energy into mechanical energy|[https://www.electricaleasy.com](https://www.electricaleasy.com)|
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
    |4|Sensors [electronic]|
 
-Circuit Design
+#### Circuit Design
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)
+
+#### Block diagram of the machine
+https://github.com/h-division-2018-2019-even/Repo-8/issues/2#issue-405247590
+
+
 
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
 EXCAVATORS
