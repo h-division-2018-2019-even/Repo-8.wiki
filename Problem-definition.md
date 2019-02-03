@@ -11,7 +11,7 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 
 |Slno.|Questions|Answers|category|
 |:-----|:----------|:-----------|:---------|
-|1|On what type of soil should the robot be used? | Five different types of seed should be used.|objective|
+|1|How many types of seeds should the robot be able to use? | Five different types of seeds.|objective|
 |2|To what extent should it be user friendly? |Any layman person should be able to use it.|objective|
 |3|On what type of soil should it be used? |Black soil.|objective|
 |4|Should it have seed storage facility? |Yes|objective|
@@ -33,9 +33,11 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 |21|Should the robot change its path if there are obstacles in its way?|Yes.|function|
 |22|Does the machine has to indicate the process of completion?|Yes, and also should be able to indicate when the seed container gets empty.|function|
 
-Obtained information through basic survey and customer interaction and its requirements
+### Obtained information through basic survey and customer interaction and its requirements
+
+
 |Slno.|Observation and from Lit.survey|Requirements|
-|:--------|:--------|:-------|
+|:----|:---------------|:-------------|
 |1|Based on power source|supply both AC and Dc power|
 |2|Based on the cost of competing products in market|cost of robot should not exceed rupees four thousand|
 |3|Based on portability|Should not weigh more than 3 kgs.|
@@ -44,5 +46,26 @@ Obtained information through basic survey and customer interaction and its requi
 |6|Based on storage compartments.|one container/storage compartment.|
 |7|Based on storage capacity of seeds|should be able to carry a minimum of 100 grams of seeds on one go.|
 
+###1.1 Identification of client's objectives
+ * A list of design objectives
 
+|Sl.No|Objectives|
+|:-----|:--------------|
+|01|The robot should be interactive.|
+|02|It should be user friendly.|
+|03|The robot should be cost effective.|
+|04|It should be portable.|
+|05|The robot should be rugged in nature.|
+|06|It should be able to operate through wireless controls.|
+
+###1.2 Prioritizing the identified design objectives
+ *Pair-wise comparison chart(PCC)
+
+|Objectives|interactive|User friendly|cost effective|portable|Rugged|score|
+|:---------|:---------|:-----------|:------------|:-----------|:---------|:--------|:-------|
+|interactive| ****|1|1|0|1|3|
+|user friendly|0|****|0|0|0|0|
+|Cost effective|0|1|****|0|1|2|
+|Portable|1|1|1|****|1|4|
+|Rugged|0|1|0|0|****|1|
 
