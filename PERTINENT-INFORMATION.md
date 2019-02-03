@@ -1,6 +1,7 @@
 # SEED SOWING BOT
 
 ### University of Agriculture Science has given a project to KLETech University for a seed sowing machine which can be controlled remotely.
+---
 ## SOME EXISTING SOLUTIONS - 
 Common solutions include sowing by hand, using tractors/harvesters or sowing by man powered machines
 
@@ -10,14 +11,14 @@ Common solutions include sowing by hand, using tractors/harvesters or sowing by 
     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
 ## SOME DIY PROJECTS -
-Some seed sowing bots developed by other institutes and commercial companies are given as follows - 
-1. Automated seed sowing robot\
-Mass produced by nevon projects to help provide prototype to other institutes.
+Some seed sowing bots developed by other institutes and commercial companies are given as follows 
+###Automated seed sowing robot
+Mass produced by nevon projects to help provide prototype to other institutes
     
-   NEVONS BOT
 
+     NEVON'S SEED SOWING BOT
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
-It has a major disadvantage that it does not actually sow the seeds but lays them on the ground.
+But this bot has a major disadvantage that it does not actually sow the seeds, but lays them on the ground.
 2. Bluetooth connected Multipurpose autonomous agricultural robot
 
 ![](https://camo.githubusercontent.com/f99a24e725c7dbf7d91f7b1f031aef7905444c44/68747470733a2f2f692e7974696d672e636f6d2f76692f342d326e3473414a616d732f6d617872657364656661756c742e6a7067)
