@@ -36,7 +36,13 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 Obtained information through basic survey and customer interaction and its requirements
 |Slno.|Observation and from Lit.survey|Requirements|
 |:--------|:--------|:-------|
-|1|
+|1|Based on power source|supply both AC and Dc power|
+|2|Based on the cost of competing products in market|cost of robot should not exceed rupees four thousand|
+|3|Based on portability|Should not weigh more than 3 kgs.|
+|4|Based on mode of operation.|wireless semi-automatic controls.|
+|5|To detect the obstacles in the robot's path.|IR sensors are required.|
+|6|Based on storage compartments.|one container/storage compartment.|
+|7|Based on storage capacity of seeds|should be able to carry a minimum of 100 grams of seeds on one go.|
 
 
 
