@@ -33,7 +33,7 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 |20|Should the robot change its path if there are obstacles in its way?|Yes.|function|
 |21|Does the machine has to indicate the process of completion?|Yes, and also should be able to indicate when the seed container gets empty.|function|
 
-### Obtained information through basic survey and customer interaction and its requirements
+### Obtained information through basic survey, customer interaction and its requirements
 
 
 |Slno.|Observation and from Lit.survey|Requirements|
