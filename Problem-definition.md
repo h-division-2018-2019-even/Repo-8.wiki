@@ -56,16 +56,38 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 |03|The robot should be cost effective.|
 |04|It should be portable.|
 |05|The robot should be rugged in nature.|
-|06|It should be able to operate through wireless controls.|
 
-###1.2 Prioritizing the identified design objectives
- *Pair-wise comparison chart(PCC)
+
+### 1.2 Prioritizing the identified design objectives\
+*Pair-wise comparison chart(PCC)
 
 |Objectives|interactive|User friendly|cost effective|portable|Rugged|score|
-|:---------|:---------|:-----------|:------------|:-----------|:---------|:--------|:-------|
+|:---------|:---------|:-----------|:------------|:-----------|:---------|:--------|
 |interactive| ****|1|1|0|1|3|
 |user friendly|0|****|0|0|0|0|
 |Cost effective|0|1|****|0|1|2|
 |Portable|1|1|1|****|1|4|
 |Rugged|0|1|0|0|****|1|
+
+### Ranking the objectives in order of decreasing value of importance and the list is
+
+1. Portable.\
+2.interactive.\
+3.Cost effective.\
+4.Rugged.\
+5.User friendly.
+
+### Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulate d as follows\
+
+Problem definition version 1.1\ 
+
+Design a seed sowing robot which is portable,and interactive.The robot should be cost effective,rugged in nature and also user friendly. \
+
+### 1.3 Identified Constraints 
+1.Cost of the robot should be within four thousand rupees.\
+2.It should weigh between 2 to 3 kilograms.\
+3.Dimensions of the robot should be 30*20 cms.\
+4.It should be able to work continuosly  for atleast 3 hours.\
+
+
 
