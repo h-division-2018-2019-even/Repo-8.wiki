@@ -77,9 +77,9 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).\
 4.Rugged.\
 5.portable.
 
-### Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulate d as follows
+## Based on the information gathered through interaction with client,initial survey and completing phase 1.1 the problem definition is formulate d as follows
 
-Problem definition version 1.1
+### Problem definition version 1.1
 
 Design a seed sowing robot which is interactive.The robot should be cost effective,user friendly,rugged in nature and also portable. 
 
@@ -91,16 +91,16 @@ Design a seed sowing robot which is interactive.The robot should be cost effecti
 5.It should be able to carry a minimum of 100 grams of seeds once filled.\
 6.It should be able to work with a minimum of 5 variety of seeds.
 
-problem definition version 1.2
+### problem definition version 1.2
 
 Design a seed sowing robot which is interactive.The robot should be cost effective,user friendly,rugged in nature and also portable..The cost of the robot should be within four thousand rupees.The dimensions of robot should be 30*20 cms and should weigh in the range of 2 to 3 kilograms.It should be able to work continuously for at least 3 hours and also be able to carry a minimum of 100 grams of seeds once filled.It should be able to work with a minimum of 5 variety of seeds.
 
 ### 1.4 Identified functions
 1.The robot should be semi-automatic and controlled wirelessly.\
 2.It should be able to change its path if there are obstacles in its way.\
-3.It should beep or indicate when the process completes and also when the seed container gets empty.\
+3.It should beep or indicate when the process completes and also when the seed container gets empty.
 
-Problem definition version 1.3
+### Problem definition version 1.3
 
 Design a seed sowing robot which is interactive.The robot should be cost effective,user friendly,rugged in nature and also portable.The cost of the robot should be within four thousand rupees.The dimensions of robot should be 30*20 cms and should weigh in the range of 2 to 3 kilograms.It should be able to work continuously for at least 3 hours and also be able to carry a minimum of 100 grams of seeds once filled.It should be able to work with a minimum of 5 variety of seeds.
 The robot should be semi-automatic and must be controlled wirelessly. It should be able to change its path whenever there are obstacles in its way.It should  beep or indicate when the process completes and also when the seed container gets empty.
