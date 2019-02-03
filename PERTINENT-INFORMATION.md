@@ -5,32 +5,41 @@
 ## SOME EXISTING SOLUTIONS - 
 Common solutions include sowing by hand, using tractors/harvesters or sowing by man powered machines
 
-    MAN POWERED RICE SOWING MACHINE
+   
    ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
+ 
+                                                  A MAN POWERED RICE SOWING MACHINE
     
-    SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
+                                                  
+
+                                                  SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
+----
 ## SOME DIY PROJECTS -
 Some seed sowing bots developed by other institutes and commercial companies are given as follows 
-###Automated seed sowing robot
+
+### Automated seed sowing robot
 Mass produced by nevon projects to help provide prototype to other institutes
-    
 
-     NEVON'S SEED SOWING BOT
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
-But this bot has a major disadvantage that it does not actually sow the seeds, but lays them on the ground.
-2. Bluetooth connected Multipurpose autonomous agricultural robot
+     
 
+                                               NEVON'S STANDARD SEED SOWING BOT
+But this bot has a major disadvantage that it does not actually sow the seeds, but instead lays them on the ground.
+### Bluetooth connected multipurpose autonomous agricultural robot
 ![](https://camo.githubusercontent.com/f99a24e725c7dbf7d91f7b1f031aef7905444c44/68747470733a2f2f692e7974696d672e636f6d2f76692f342d326e3473414a616d732f6d617872657364656661756c742e6a7067)
+     
 
+                                                MULTIPURPOSE BOT
 This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.These robots are used to reduce human intervention, ensuring proper irrigation and efficient utilization of resources.\
 These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil
 condition, soil sensors for drip irrigation in rain feed areas.
 
-3. Tetrix seed sowing robot\
-
+### Tetrix seed sowing robot
 ![](https://i.ytimg.com/vi/Vnj-umkTwO4/maxresdefault.jpg)
+     
 
+                                          TETRIX CHANNEL USED SEED SOWING ROBOT DESIGNED IN JAPAN
 A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The twoparts at the sides create a small trench for the seeds to be planted in.
 The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind themechanism and are dropped as the robot moves along.
 
