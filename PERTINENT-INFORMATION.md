@@ -9,12 +9,14 @@ Common solutions include sowing by hand, using tractors/harvesters or sowing by 
    ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
  
                                                   A MAN POWERED RICE SOWING MACHINE
+(image courtesy: http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html)
     
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
                                                   
+                                         SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
+(image courtesy: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
 
-                                                  SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
-----
 ## SOME DIY PROJECTS -
 Some seed sowing bots developed by other institutes and commercial companies are given as follows 
 
@@ -25,12 +27,16 @@ Mass produced by nevon projects to help provide prototype to other institutes
      
 
                                                NEVON'S STANDARD SEED SOWING BOT
+(image courtesy: https://nevonprojects.com/automatic-seed-sowing-robot/)
+
 But this bot has a major disadvantage that it does not actually sow the seeds, but instead lays them on the ground.
 ### Bluetooth connected multipurpose autonomous agricultural robot
 ![](https://camo.githubusercontent.com/f99a24e725c7dbf7d91f7b1f031aef7905444c44/68747470733a2f2f692e7974696d672e636f6d2f76692f342d326e3473414a616d732f6d617872657364656661756c742e6a7067)
      
 
-                                                MULTIPURPOSE BOT
+                                            MULTIPURPOSE BOT
+(image courtesy:https://camo.githubusercontent.com)
+
 This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.These robots are used to reduce human intervention, ensuring proper irrigation and efficient utilization of resources.\
 These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil
 condition, soil sensors for drip irrigation in rain feed areas.
@@ -39,44 +45,53 @@ condition, soil sensors for drip irrigation in rain feed areas.
 ![](https://i.ytimg.com/vi/Vnj-umkTwO4/maxresdefault.jpg)
      
 
-                                          TETRIX CHANNEL USED SEED SOWING ROBOT DESIGNED IN JAPAN
+                                  AN TETRIX USED SEED SOWING ROBOT DESIGNED IN JAPAN
+(image courtesy: https://www.youtube.com/watch?v=Vnj-umkTwO4)
+
 A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The twoparts at the sides create a small trench for the seeds to be planted in.
 The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind themechanism and are dropped as the robot moves along.
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
+
 1.DC motor
 \
 ![](https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg)\
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
-   wheels connected to the robot.\
+   wheels connected to the robot.
+
 2.Battery
 \
 ![](https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png)\
    Battery is used to supply power to the dc motors and controllers. A 12v dc battery is used
    for oupr robot for drining dc motors. A 5 volt supply is used by the controller and for driving
-   relays.\
+   relays.
+
 3.Arduino
 \
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)\
    An easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a 
    button,or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something 
    online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do 
-   so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing.[1] \
+   so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing. 
+
 4.Motor controller
 \
-![](https://i.ytimg.com/vi/o0zjkCtv1LM/hqdefault.jpg)\
+![](https://i.ytimg.com/vi/o0zjkCtv1LM/hqdefault.jpg)
+
    A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance 
    of an electric motor. A motor controller might include a manual or automatic means for starting and stopping the 
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
-   and protecting against overloads and faults.\
+   and protecting against overloads and faults.
 \
 5.Spur Gears
 \
-http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400\
+![](http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400)
+   
    These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
 6.Sensors
 \
-http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400
+![](https://www.robomart.com/blog/wp-content/uploads/2015/10/SKU026931_4-300x300.jpg)
+
    These are some extra items that can be used to make the Bot more compatible and user friendly.\\
 
 
@@ -93,11 +108,16 @@ http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)[3]
 
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
+
 EXCAVATORS
 ![working of excavator](https://upload.wikimedia.org/wikipedia/commons/1/1d/Excavator_mechanism.gif)
+
+(image courtesy: https://wikipedia.org/excavators)
+
 Principle - Hydraulic pumps drive the system through the power of the engine which are transmitted to the hydraulic motors, hydraulic cylinders and other actuators, which then action to promote the work to complete a variety of jobs.
 
-    Table 2 : Hints and Ideas that can be helpful for making seed sowing bot
+
+         Table 2 : Hints and Ideas that can be helpful for making seed sowing bot
 
 |Sl.No.| Observation |Conclusion|
 |:--|:----------------------------------------|:----------------------------|
@@ -105,10 +125,10 @@ Principle - Hydraulic pumps drive the system through the power of the engine whi
 |2|Tractors operated in fields have ridges on their wheels|Ridged wheels are required for smooth operation of the bot in farms|
 |3|Tractors have strong claw-like structure|Bot should have strong claw-like structure for low level earth moving operation|
 |4|Electronic Robots operated both on dc/ac have voltage regulators|Voltage regulators are needed in our bot to so that the bot can be operated by a fixed output voltage|
-|5|IR(Infrared) sensors present in electronic toy cars are used to detect obstacles in its path| Our  bot need IR sensors to detect obstacles in it path to avoid damage to it|
+|5|IR(Infrared) or ultrasonic sensors present in electronic toy cars are used to detect obstacles in its path| Our  bot needs IR sensors to detect obstacles in it path to avoid damage to it|
 
 
-Table 3 : Cost Estimation
+                   Table 3 : Cost Estimation
 
 |Sl.No.| Item |Estimated Cost in Rupees|
 |:--|:----------------------------------------|:---------------|
@@ -129,7 +149,7 @@ Table 3 : Cost Estimation
 
 
 
-Reference:
+## Reference:
 
 1.https://www.arduino.cc/en/guide/introduction
 
