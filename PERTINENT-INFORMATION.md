@@ -56,15 +56,19 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
 1.DC motor
 \
 ![](https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg)\
+
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
-   wheels connected to the robot.
+   wheels connected to the robot.[8]
+
+
 
 2.Battery
 \
 ![](https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png)\
-   Battery is used to supply power to the dc motors and controllers. A 12v dc battery is used
-   for oupr robot for drining dc motors. A 5 volt supply is used by the controller and for driving
-   relays.
+   
+   Battery is used to supply power to the dc motors and controllers. A 12v dc battery can be used
+   by our robot for driving dc motors. A 5 volt supply is used by the controller and for driving
+   relays.[9]
 
 3.Arduino
 \
@@ -72,7 +76,7 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
    An easy-to-use hardware and software. Arduino boards are able to read inputs - light on a sensor, a finger on a 
    button,or a Twitter message - and turn it into an output - activating a motor, turning on an LED, publishing something 
    online. You can tell your board what to do by sending a set of instructions to the microcontroller on the board. To do 
-   so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing. 
+   so you use the Arduino programming language (based on Wiring), and the Arduino Software (IDE), based on Processing. [10]
 
 4.Motor controller
 \
@@ -81,18 +85,18 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
    A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance 
    of an electric motor. A motor controller might include a manual or automatic means for starting and stopping the 
    motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, 
-   and protecting against overloads and faults.
+   and protecting against overloads and faults.[11]
 \
 5.Spur Gears
 \
 ![](http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400)
    
-   These are Just normal gears that are used to allow the Bot to move along its defined mechanism.\
+   These are Just normal gears that are used to allow the Bot to move along its defined mechanism.[12]\
 6.Sensors
 \
 ![](https://www.robomart.com/blog/wp-content/uploads/2015/10/SKU026931_4-300x300.jpg)
 
-   These are some extra items that can be used to make the Bot more compatible and user friendly. Sensors help minimise errors and detect obstacles on it's path.Ultrasonic sensors can beep when a particular condition is achieved.
+   These are some extra items that can be used to make the Bot more compatible and user friendly. Sensors help minimise errors and detect obstacles on it's path.Ultrasonic sensors can beep when a particular condition is achieved.[13]
 
 
                         Table 1 Information collected from various sources
@@ -154,19 +158,38 @@ Principle - Hydraulic pumps drive the system through the power of the engine whi
 
 ## Reference:
 
-1.https://www.arduino.cc/en/guide/introduction
+1. https://www.arduino.cc/en/guide/introduction
 
-2.https://en.wikipedia.org/wiki/Motor_controller
+2. https://en.wikipedia.org/wiki/Motor_controller
 
-3.http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
+3. http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
 
-4.http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html
+4. http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html
 
-5.https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg
+5. https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg
 
-6.https://nevonprojects.com/automatic-seed-sowing-robot/
+6. https://nevonprojects.com/automatic-seed-sowing-robot/
 
-7.https://camo.githubusercontent.com
+7. https://camo.githubusercontent.com
+
+8. https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg
+
+9. https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png
+
+10. https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg
+
+11. https://i.ytimg.com/vi/o0zjkCtv1LM/hqdefault.jpg
+
+12. http://projectpoint.in/thumb.php?f=image/data/000_1803p.jpg&w=400
+
+13. https://www.robomart.com/blog/wp-content/uploads/2015/10/SKU026931_4-300x300.jpg
+
+
+
+
+
+
+
 
 
 
