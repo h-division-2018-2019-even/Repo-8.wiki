@@ -8,14 +8,14 @@ Common solutions include sowing by hand, using tractors/harvesters or sowing by 
    
    ![](https://5.imimg.com/data5/GX/JV/MY-3960948/seed-sowing-machine-500x500.jpg)   
  
-                                                  A MAN POWERED RICE SOWING MACHINE
-(image courtesy: http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html)
+                                                  A MAN POWERED RICE SOWING MACHINE[4]
+
     
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
                                                   
-                                     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
-(image courtesy: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
+                                     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT[5]
+
 
 ## SOME DIY PROJECTS -
 Some seed sowing bots developed by other institutes and commercial companies are given as follows 
@@ -26,16 +26,16 @@ Mass produced by nevon projects to help provide prototype to other institutes
    ![Nevon's bot](https://nevonprojects.com/wp-content/uploads/2017/11/seed-sowing-robot.jpg )
      
 
-                                               NEVON'S STANDARD SEED SOWING BOT
-(image courtesy: https://nevonprojects.com/automatic-seed-sowing-robot/)
+                                               NEVON'S STANDARD SEED SOWING BOT[6]
+
 
 But this bot has a major disadvantage that it does not actually sow the seeds, but instead lays them on the ground.
 ### Bluetooth connected multipurpose autonomous agricultural robot
 ![](https://camo.githubusercontent.com/f99a24e725c7dbf7d91f7b1f031aef7905444c44/68747470733a2f2f692e7974696d672e636f6d2f76692f342d326e3473414a616d732f6d617872657364656661756c742e6a7067)
      
 
-                                            MULTIPURPOSE BOT
-(image courtesy:https://camo.githubusercontent.com)
+                                            MULTIPURPOSE BOT[7]
+
 
 This robot can be controlled through Bluetooth for ploughing, seeding and irrigation systems.These robots are used to reduce human intervention, ensuring proper irrigation and efficient utilization of resources.\
 These robots are mainly useful in automated weedcontrol, usage of fertilizers based on soil
@@ -45,11 +45,11 @@ condition, soil sensors for drip irrigation in rain feed areas.
 ![](https://i.ytimg.com/vi/Vnj-umkTwO4/maxresdefault.jpg)
      
 
-                                  A TETRIX USED SEED SOWING ROBOT DESIGNED IN JAPAN
-(image courtesy: https://www.youtube.com/watch?v=Vnj-umkTwO4)
+                                  A TETRIX USED SEED SOWING ROBOT DESIGNED IN JAPAN[8]
 
-A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The twoparts at the sides create a small trench for the seeds to be planted in.
-The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind themechanism and are dropped as the robot moves along.
+
+A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The two parts at the sides create a small trench for the seeds to be planted in.
+The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX MAX Flat element is used to drop the seeds.The seeds are stored behind the mechanism and are dropped as the robot moves along.
 
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
 
@@ -92,7 +92,7 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
 \
 ![](https://www.robomart.com/blog/wp-content/uploads/2015/10/SKU026931_4-300x300.jpg)
 
-   These are some extra items that can be used to make the Bot more compatible and user friendly.\\
+   These are some extra items that can be used to make the Bot more compatible and user friendly. Sensors help minimise errors and detect obstacles on it's path.Ultrasonic sensors can beep when a particular condition is achieved.
 
 
                         Table 1 Information collected from various sources
@@ -159,6 +159,14 @@ Principle - Hydraulic pumps drive the system through the power of the engine whi
 2.https://en.wikipedia.org/wiki/Motor_controller
 
 3.http://www.ijcstjournal.org/volume-5/issue-2/IJCST-V5I2P27.pdf
+
+4.http://www.esuppliersindia.com/ksnm-marketing/wetland-seed-sowing-machine-pr2372945-sCATALOG-swf.html
+
+5.https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg
+
+6.https://nevonprojects.com/automatic-seed-sowing-robot/
+
+7.https://camo.githubusercontent.com
 
 
 
