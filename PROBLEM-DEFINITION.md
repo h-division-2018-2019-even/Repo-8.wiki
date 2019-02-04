@@ -21,7 +21,7 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).
 |7|Should the robot be wired or wireless?|Wireless.|objective|
 |8|Whether the robot should be rugged in nature?| Yes.|objective|
 |9|What is preferable power source?| It should run on both Ac and Dc supply.|objective| 
-|10|What should be the size limit of the robot?|It should be of 30*20 cms in dimension.|constraint|
+|10|What should be the size limit of the robot?|It should be of 30 cms*20 cms in dimension.|constraint|
 |11|How many types of seeds should the robot be able to use? | Five different types of seeds.|constraint|
 |12|What should be the cost limit of the robot?|The cost must not exceed four thousand rupees.|constraint|
 |13|What should be the height of the robot?|1 foot|constraint|
