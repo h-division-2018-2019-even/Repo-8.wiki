@@ -54,7 +54,7 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
 ## IMPORTANT COMPONENTS THAT CAN BE USED FOR THE PROTOTYPE
 
 1.DC motor
-\
+
 ![](https://4.imimg.com/data4/CT/PW/MY-9606729/dc-motor-60-rpm-500x500.jpg)\
 
    A dc motor converts electrical energy to mechanical energy. Two dc motor are to be used for driving the
@@ -63,7 +63,7 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
 
 
 2.Battery
-\
+
 ![](https://sc01.alicdn.com/kf/HTB1WEt9XgvD8KJjy0Fl761gBFXar/Rechargeable-12v-7ah-gel-UPS-Battery.png_350x350.png)\
    
    Battery is used to supply power to the dc motors and controllers. A 12v dc battery can be used
@@ -142,11 +142,9 @@ Principle - Hydraulic pumps drive the system through the power of the engine whi
 |1|Arduino kit| 2100.00|
 |2|Spur Gear|350.00|
 |3|Seed Bucket|20.00|
-|4|Microcontroller|250.00|
-|5|IR sensor|150.00|
-|6|Motor Controller|150.00|
-|7|12V 3A-h DC supply|970.00|
-|||Total         : 3990.00|
+|4|12V 3A-h DC supply|970.00|
+|6|Supplementary items|300|
+|||Total         : 3740.00|
 
 
 
