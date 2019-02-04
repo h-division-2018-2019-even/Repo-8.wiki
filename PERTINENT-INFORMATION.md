@@ -45,7 +45,7 @@ condition, soil sensors for drip irrigation in rain feed areas.
 ![](https://i.ytimg.com/vi/Vnj-umkTwO4/maxresdefault.jpg)
      
 
-                                  AN TETRIX USED SEED SOWING ROBOT DESIGNED IN JAPAN
+                                  A TETRIX USED SEED SOWING ROBOT DESIGNED IN JAPAN
 (image courtesy: https://www.youtube.com/watch?v=Vnj-umkTwO4)
 
 A 96 mm TETRIX MAX Channel attached to a TETRIX MAX Flat Building Plate is made for a great digging mechanism. The twoparts at the sides create a small trench for the seeds to be planted in.
