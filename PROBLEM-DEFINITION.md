@@ -4,7 +4,7 @@
 
 Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).
 
-1.Client: Raghuraj Adi sir.\
+1.Client:Mr. Raghuraj Adi.\
 2.Users:University of Agriculture Science
 
 
@@ -20,7 +20,7 @@ Designers: Anjana(863),Abhimalya(807),Aman(828),Ankit(864).
 |6|should it be able to dig on an inclined plane?|No,not necessarily.|objective|
 |7|Should the robot be wired or wireless?|Wireless.|objective|
 |8|Whether the robot should be rugged in nature?| Yes.|objective|
-|9|What is preferable power source?| It should run on both Ac and Dc supply.|objective| 
+|9|What should be its compatibility regarding power source?| It should run on both Ac and Dc supply.|objective| 
 |10|What should be the size limit of the robot?|It should be of 30 cms*20 cms in dimension.|constraint|
 |11|How many types of seeds should the robot be able to use? | Five different types of seeds.|constraint|
 |12|What should be the cost limit of the robot?|The cost must not exceed four thousand rupees.|constraint|
@@ -97,11 +97,20 @@ Design a seed sowing robot which is interactive.The robot should be cost effecti
 Design a seed sowing robot which is interactive.The robot should be cost effective,user friendly,rugged in nature and also portable..The cost of the robot should be within four thousand rupees.The dimensions of robot should be 30*20 cms and should weigh in the range of 2 to 3 kilograms.It should be able to work continuously for at least 3 hours and also be able to carry a minimum of 100 grams of seeds once filled.It should be able to work with a minimum of 5 variety of seeds.
 
 ### 1.4 Identified functions
-1.The robot should be semi-automatic. 
-2.It should be able to change its path if there are obstacles in its way.\
-3.It should beep or indicate when the process completes. 
-4.The robot should be controlled wirelessly.
-5.The robot should indicate when the seed container gets empty.
+
+1.The robot should dig the ground according to the type of seed input.
+
+2.The robot should sow the seeds at a required rate.
+
+3.The robot should put a required soil-cover on the seeds.
+
+4.It should be able to pause if there are obstacles in its way.
+
+5.It should be able to change its path through remote-control.
+
+6.The robot should indicate when the seed container gets empty.
+
+7.It should notify when the process completes. 
 
 
 ### Problem definition version 1.3
