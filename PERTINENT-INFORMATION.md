@@ -14,7 +14,7 @@ Common solutions include sowing by hand, using tractors/harvesters or sowing by 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
                                                   
-                                         SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
+                                     SOWING BY TRACTORS IS DONE BY ADDING A PLANTER ATTACHMENT
 (image courtesy: https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Sowing_machine_Nordsten.jpg/300px-Sowing_machine_Nordsten.jpg)
 
 ## SOME DIY PROJECTS -
@@ -105,6 +105,9 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
    |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
    |4|Sensors [electronic]|mainly used to detect obstacles in the path of its motion|https://www.azosensors.com/article.aspx?ArticleID=339|
 #### Circuit Design
+A standard circuit board for the bot would be-
+
+
 ![image](https://user-images.githubusercontent.com/46926476/52163214-27f1f980-2705-11e9-86ed-90f0e08dc4aa.png)[3]
 
 ## INTERESTING IDEAS TO BE GATHERED FROM SURROUNDINGS
