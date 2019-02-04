@@ -106,8 +106,9 @@ The bot is remote controlled. A standard servo motor coupled with a 96 mm TETRIX
    |:-------|:-------------|:----------------------------|:---------|
    |1|DC Motor [electronic]|converts electrical energy into mechanical energy|[https://www.electricaleasy.com](https://www.electricaleasy.com)|
    |2|Battery [electronic]|Electrochemical reactions,Electromotive force|[https://en.m.wikipedia.org](https://en.m.wikipedia.org)|
-   |3|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
-   |4|Sensors [electronic]|mainly used to detect obstacles in the path of its motion|https://www.azosensors.com/article.aspx?ArticleID=339|
+   |3|Arduino[Electronic]|It is a microcontroller that can be used to programme,erase,and reprogramme at any given time.|[https://www.semanticscholar.org>paper](https://www.semanticscholar.org>paper)|
+   |4|Spur gear [mechanical]|tranfer motion from one shaft to a parallel shaft|[https://www.instrutables.com](https://www.instrutables.com)|
+   |5|Sensors [electronic]|mainly used to detect obstacles in the path of its motion|https://www.azosensors.com/article.aspx?ArticleID=339|
 #### Circuit Design
 A standard circuit board for the bot would be-
 
