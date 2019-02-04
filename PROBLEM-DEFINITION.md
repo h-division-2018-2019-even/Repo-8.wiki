@@ -97,9 +97,12 @@ Design a seed sowing robot which is interactive.The robot should be cost effecti
 Design a seed sowing robot which is interactive.The robot should be cost effective,user friendly,rugged in nature and also portable..The cost of the robot should be within four thousand rupees.The dimensions of robot should be 30*20 cms and should weigh in the range of 2 to 3 kilograms.It should be able to work continuously for at least 3 hours and also be able to carry a minimum of 100 grams of seeds once filled.It should be able to work with a minimum of 5 variety of seeds.
 
 ### 1.4 Identified functions
-1.The robot should be semi-automatic and controlled wirelessly.\
+1.The robot should be semi-automatic. 
 2.It should be able to change its path if there are obstacles in its way.\
-3.It should beep or indicate when the process completes and also when the seed container gets empty.
+3.It should beep or indicate when the process completes. 
+4.The robot should be controlled wirelessly.
+5.The robot should indicate when the seed container gets empty.
+
 
 ### Problem definition version 1.3
 
