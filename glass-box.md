@@ -2,7 +2,8 @@
 # BLACK BOX REPRESENTATION
 
 
-![blackbox](https://user-images.githubusercontent.com/46989137/52725739-c7519f00-2fd7-11e9-89d1-babf7ce9f541.PNG)
+![blackbox1](https://user-images.githubusercontent.com/46989137/52728366-2bc32d00-2fdd-11e9-9386-0ad556c22328.PNG)
+
 
 
 
@@ -39,3 +40,5 @@
 |    -       |The robot gets turned off.|
 
  
+## Function Tree
+
