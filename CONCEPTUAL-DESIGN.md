@@ -54,11 +54,11 @@
 
 ## Morphological Chart
 
-|Function|Mean1|Mean2|Mean3|Mean4|
-|:--------|:-------|:---------|:------|:-------|
-|Movement|off-road wheels|MiniQ motor wheel set with encoder|Tank tracks|Caster wheels|
-|Digging Mechanism|Crane|land divider| Trencher|  -|
-|Seed dropping Mechanism|Conveyor belt|semi split disc with funnel|cup feed mechanism|Trencher with stepper motor|
-|soil cover|Roller|Rubber sheet|metal sheet|-|
-|sensor| IR sensor| Ultrasonic sensor|displacement sensor|-|
-|Indicator|LED Light|Beep|Message on mobile|all three|
+|Function|Mean1|Mean2|Mean3|Mean4|Mean5|
+|:--------|:-------|:---------|:------|:-------|:-----|
+|Movement|off-road wheels|MiniQ motor wheel set with encoder|Tank tracks|Caster wheels|-|
+|Digging Mechanism|Crane|land divider| Trencher|Tiller|Broadfork|
+|Seed dropping Mechanism|Conveyor belt|semi split disc with funnel|cup feed mechanism|Trencher with stepper motor|-|
+|soil cover|Roller|Rubber sheet|metal sheet|Rake|Blade harrow leveler|
+|sensor| IR sensor| Ultrasonic sensor|displacement sensor|-|-|
+|Indicator|LED Light|Beep|Message on mobile|all three|-|
