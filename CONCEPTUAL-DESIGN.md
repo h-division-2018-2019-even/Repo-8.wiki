@@ -50,3 +50,15 @@
 
 
 ![glassbox](https://user-images.githubusercontent.com/46989137/52734919-61234700-2fec-11e9-9dfd-b509ade10a79.PNG)
+
+
+## Morphological Chart
+
+|Function|Mean1|Mean2|Mean3|Mean4|
+|:--------|:-------|:---------|:------|:-------|
+|Movement|off-road wheels|MiniQ motor wheel set with encoder|Tank tracks|Caster wheels|
+|Digging Mechanism|Crane|land divider| Trencher|  -|
+|Seed dropping Mechanism|Conveyor belt|semi split disc with funnel|cup feed mechanism|Trencher with stepper motor|
+|soil cover|Roller|Rubber sheet|metal sheet|-|
+|sensor| IR sensor| Ultrasonic sensor|displacement sensor|-|
+|Indicator|LED Light|Beep|Message on mobile|all three|
