@@ -58,7 +58,17 @@
 |:--------|:-------|:---------|:------|:-------|:-----|
 |Movement|off-road wheels|MiniQ motor wheel set with encoder|Tank tracks|Caster wheels|-|
 |Digging Mechanism|Crane|land divider| Trencher|Tiller|Broadfork|
-|Seed dropping Mechanism|Conveyor belt|semi split disc with funnel|cup feed mechanism|Trencher with stepper motor|-|
+|Seed dropping Mechanism|Conveyor belt|semi split disc with funnel|cup feed mechanism with wheel| stepper motor controlled lids|-|
 |soil cover|Roller|Rubber sheet|metal sheet|Rake|Blade harrow leveler|
 |sensor| IR sensor| Ultrasonic sensor|displacement sensor|-|-|
 |Indicator|LED Light|Beep|Message on mobile|all three|-|
+
+## Concept design 1
+
+* movement through off-road wheels
+* Digging through Broadfork
+* Seed dropping through cup feed mechanism with wheel
+* Covering soil through blade harrow leveler
+
+
+
