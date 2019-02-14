@@ -1,0 +1,2 @@
+|Slno.|Objectives|Weightage|
+|:-----|:----------|:-----------|
