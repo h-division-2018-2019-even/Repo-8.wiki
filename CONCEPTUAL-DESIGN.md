@@ -83,6 +83,15 @@
 
 ## Concept design 3
 
+* movement through caster wheels
+* Digging through metal claw
+* Seed dropping through conveyor belt with hole
+* Covering soil with roller
+ 
+
+![img20190216093726](https://user-images.githubusercontent.com/46989137/52895879-621fc880-31e6-11e9-8188-6d3e33e466a4.jpg)
+
+
 
 
 
