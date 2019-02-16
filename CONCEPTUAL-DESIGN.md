@@ -69,7 +69,7 @@
 * Digging through Broadfork
 * Seed dropping through cup feed mechanism with wheel with compartments.
 * Covering soil through metal plate.
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/46926476/52895302-4e706400-31de-11e9-8995-36fda8d0d668.png)
 
 
 
