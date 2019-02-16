@@ -63,6 +63,11 @@
 |sensor| IR sensor| Ultrasonic sensor|displacement sensor|-|-|
 |Indicator|LED Light|Beep|Message on mobile|all three|-|
 
+## Concept Design 1
+
+
+
+
 ## Concept design 2
 
 * Movement through off-road wheels
@@ -70,6 +75,7 @@
 * Seed dropping through cup feed mechanism with wheel with compartments.
 * Covering soil through metal plate.
 ![image](https://user-images.githubusercontent.com/46926476/52895302-4e706400-31de-11e9-8995-36fda8d0d668.png)
+
 
 
 
