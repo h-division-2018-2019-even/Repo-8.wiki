@@ -91,6 +91,14 @@
 
 ![img20190216093726](https://user-images.githubusercontent.com/46989137/52895879-621fc880-31e6-11e9-8188-6d3e33e466a4.jpg)
 
+## concept design 4
+
+* Movement through chain drive
+* Digging through sharp metal 
+* Seed dropping through semi split disc with funnel
+* Covering soil with blade harrow leveler 
+
+
 
 
 
