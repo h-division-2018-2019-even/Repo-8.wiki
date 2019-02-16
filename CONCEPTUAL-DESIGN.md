@@ -67,8 +67,9 @@
 
 * movement through off-road wheels
 * Digging through Broadfork
-* Seed dropping through cup feed mechanism with wheel
-* Covering soil through blade harrow leveler
+* Seed dropping through cup feed mechanism with wheel with compartments.
+* Covering soil through metal plate.
+
 
 
 
