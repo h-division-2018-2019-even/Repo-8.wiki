@@ -63,12 +63,13 @@
 |sensor| IR sensor| Ultrasonic sensor|displacement sensor|-|-|
 |Indicator|LED Light|Beep|Message on mobile|all three|-|
 
-## Concept design 1
+## Concept design 2
 
-* movement through off-road wheels
+* Movement through off-road wheels
 * Digging through Broadfork
 * Seed dropping through cup feed mechanism with wheel with compartments.
 * Covering soil through metal plate.
+![Uploading image.png…]()
 
 
 
