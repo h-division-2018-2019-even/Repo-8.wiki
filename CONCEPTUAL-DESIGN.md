@@ -99,6 +99,9 @@
 * Covering soil with blade harrow leveler 
 
 
+![img_20190217_214132](https://user-images.githubusercontent.com/46989137/52915779-047e9f80-32fe-11e9-88a5-c801ea2f36b3.jpg)
+
+
 
 
 
