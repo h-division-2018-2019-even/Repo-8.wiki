@@ -12,14 +12,14 @@
 
 |Slno.|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |:-----|:----------|:-----------|:-----------|:-----------|:-----------|:-----------|
-|01|Interactive.|9|Datum|0|||
-|02|User-friendly.|5|Datum|-||
-|03|Portable.|3|Datum|0||
-|04|Rugged in nature.|4|Datum|0||
-|05|Semi-automatic.|2|Datum|+||
-|+Score|||0||
-|-Score|||0||
-|Total|||0|
+|01|Interactive.|9|Datum|0|0|0|
+|02|User-friendly.|5|Datum|0|0|0|
+|03|Portable.|3|Datum|0|0|+|
+|04|Rugged in nature.|4|Datum|+|-|++|
+|05|Semi-automatic.|2|Datum|+|+|--|
+|+Score|||0|6|2|11|
+|-Score|||0||0|-4|4|
+|Total|||0|6|2|7|
 
 **Justification of PUGH chart**
 
