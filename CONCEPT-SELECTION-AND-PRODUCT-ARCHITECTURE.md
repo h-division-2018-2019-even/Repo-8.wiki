@@ -49,3 +49,5 @@
 
 ## Clustering of sub-functions 
 
+![clustering glass box](https://user-images.githubusercontent.com/46989137/52929780-ca4be700-336b-11e9-8b0d-c9985f4e0ad5.PNG)
+
