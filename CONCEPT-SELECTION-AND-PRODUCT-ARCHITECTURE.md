@@ -45,3 +45,7 @@
 ||Portable.|3|More portable than Datum|
 ||Rugged in nature.|8|Much stronger and rugged than Datum|
 ||Semi-automatic.|-4|Much less automated than Datum|
+
+
+## Clustering of sub-functions 
+
