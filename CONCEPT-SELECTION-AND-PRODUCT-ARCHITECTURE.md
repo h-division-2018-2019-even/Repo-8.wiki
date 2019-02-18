@@ -30,18 +30,18 @@
 ||Portable.|0|Datum|
 ||Rugged in nature.|0|Datum|
 ||Semi-automatic.|0|Datum|\
-|2|Interactive.|0|Datum|
-||User-friendly.|0|Datum|
-||Portable.|0|Datum|
-||Rugged in nature.|0|Datum|
-||Semi-automatic.|0|Datum|\
-|3|Interactive.|0|Datum|
-||User-friendly.|0|Datum|
-||Portable.|0|Datum|
-||Rugged in nature.|0|Datum|
-||Semi-automatic.|0|Datum|\
-|4|Interactive.|0|Datum|
-||User-friendly.|0|Datum|
-||Portable.|0|Datum|
-||Rugged in nature.|0|Datum|
-||Semi-automatic.|0|Datum|
+|2|Interactive.|0|As interactive as Datum|
+||User-friendly.|0|As user-friendly as Datum|
+||Portable.|0|As portable as Datum|
+||Rugged in nature.|4|More rugged and stronger than Datum|
+||Semi-automatic.|2|More automated than datum|\
+|3|Interactive.|0|As interactive as Datum|
+||User-friendly.|0|As user-friendly as Datum|
+||Portable.|0|As portable as Datum|
+||Rugged in nature.|-4|Less rugged and weaker than datum|
+||Semi-automatic.|2|More automated than Datum|\
+|4|Interactive.|0|As interactive as Datum|
+||User-friendly.|0|As user friendly as Datum|
+||Portable.|3|More portable than Datum|
+||Rugged in nature.|8|Much stronger and rugged than Datum|
+||Semi-automatic.|-4|Much less automated than Datum|
