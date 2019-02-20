@@ -1,4 +1,4 @@
-**Assignment of weightage for the stated objectives**
+# Assignment of weightage for the stated objectives
 
 |Slno.|Objectives|Weightage|
 |:-----|:----------|:-----------|
@@ -8,7 +8,7 @@
 |04|Rugged in nature.|4|
 |05|Semi-automatic.|2|
 
-**PUGH CHART**
+# PUGH CHART
 
 |Slno.|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |:-----|:----------|:-----------|:-----------|:-----------|:-----------|:-----------|
@@ -21,7 +21,7 @@
 |-Score|||0||0|-4|4|
 |Total|||0|6|2|7|
 
-**Justification of PUGH chart**
+# Justification of PUGH chart
 
 |Design Idea No.|Objective|Score given|Justification|
 |:--|:----------|:-----------|:-----------|
