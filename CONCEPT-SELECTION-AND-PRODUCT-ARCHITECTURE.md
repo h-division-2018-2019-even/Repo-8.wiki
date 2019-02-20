@@ -53,7 +53,16 @@
 
 ## Clustering of sub-functions 
 
-![clustering glass box](https://user-images.githubusercontent.com/46989137/52929780-ca4be700-336b-11e9-8b0d-c9985f4e0ad5.PNG)
+![subsystems](https://user-images.githubusercontent.com/46989137/53117156-49aa0800-3570-11e9-92a6-46440a397788.PNG)
 
 
-![sub](https://user-images.githubusercontent.com/46989137/52930081-07fd3f80-336d-11e9-99ca-c92eafe2f8f4.PNG)
+# Identified list of subsystems
+
+1.User authentication-1\
+2.Seed Processing\
+3.Detection of Obstacles\
+4.User authentication-2
+
+### Functional tree and Component Hierarchy
+
+
