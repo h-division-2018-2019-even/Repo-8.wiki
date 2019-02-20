@@ -75,8 +75,8 @@
 
 ### System Interaction details table
 
-|              |Sub System 1|         |
-|-------------|--------|------------|
+|              |Sub System 1|         |      |
+|-------------|--------|------------|---------|
 |             |Sub System 2|Sub System 3|Sub System 4|
 |Energy Interaction|Yes|Yes|yes|
 |Data Interaction|Yes|No|Yes|
@@ -84,15 +84,15 @@
 |spatial Interaction|Yes|Yes|Yes|
 
 ## Explanation
- The interaction here is between User authentication and other three sub systems.\
-1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.\
-2. There is data interaction between user authentication-1 and seed processing since it accepts the input to start and seeds are input and process continues  and also there is data interaction between user authentication-1 and user authentication-2.\
-3. There is no material interaction between any sub systems since only sub system has operations with seeds involved.\
+ The interaction here is between User authentication and other three sub systems.
+1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.
+2. There is data interaction between user authentication-1 and seed processing since it accepts the input to start and seeds are input and process continues  and also there is data interaction between user authentication-1 and user authentication-2.
+3. There is no material interaction between any sub systems since only sub system has operations with seeds involved.
 4.There is  movement of robot during the working of all sub systems hence there is spatial interaction among all the sub systems.
 
 
-|              |Sub System 2|         |
-|-------------|--------|------------|
+|              |Sub System 2|         |     |
+|-------------|--------|------------|-------|
 |             |Sub System 1|Sub System 3|Sub System 4|
 |Energy Interaction|Yes|Yes|yes|
 |Data Interaction|Yes|Yes|No|
@@ -100,14 +100,14 @@
 |spatial Interaction|No|Yes|No|
 
 ## Explanation
- The interaction here is between seed processing and other three sub systems.\
+ The interaction here is between seed processing and other three sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.\
  2. There is data interaction between seed processing and authentication-1  since it accepts the input to start and seeds are input and process continues  and also there is data interaction between seed processing and detection of obstacles because during digging if it detects obstacles it would pause and indicate obstacles presence.\
 3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.\
 4.There is no movement of robot during the seed processing and user authentication-1 since in user authentication-1 it only accepts input and detects obstacles there is no movement.\
 
-|              |Sub System 3|         |
-|-------------|--------|------------|
+|              |Sub System 3|         |    |
+|-------------|--------|------------|----------|
 |             |Sub System 1|Sub System 2|Sub System 4|
 |Energy Interaction|Yes|Yes|yes|
 |Data Interaction|Yes|Yes|No|
@@ -115,7 +115,7 @@
 |spatial Interaction|Yes|Yes|Yes|
 
 ## Explanation
- The interaction here is between Detection of Obstacles and other three sub systems.\
+ The interaction here is between Detection of Obstacles and other three sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.\
 2. There is data interaction between detection of obstacles and user authentication-1  since it accepts the input to start and after detecting obstacles alerts about its presence and process continues  and also there is data interaction between detection of obstacles and seed processing because during digging if it detects obstacles it would pause and indicate obstacles presence.\
 3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.\
@@ -123,8 +123,8 @@
 
 
 
-|              |Sub System 4|         |
-|-------------|--------|------------|
+|              |Sub System 4|         |            |
+|-------------|--------|------------|-----------------|
 |             |Sub System 1|Sub System 2|Sub System 3|
 |Energy Interaction|Yes|Yes|yes|
 |Data Interaction|No|Yes|No|
@@ -132,7 +132,7 @@
 |spatial Interaction|Yes|Yes|Yes|
 
 ### Explanation
- The interaction here is between User authentication-2 and other three sub systems.\
+ The interaction here is between User authentication-2 and other three sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.\
 2. There is data interaction between user authentication-2  and seed processing  since after sowing seeds and covering the soil it notifies the completion of the process .\
 3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.\
