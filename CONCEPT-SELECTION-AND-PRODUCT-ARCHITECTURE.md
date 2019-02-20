@@ -73,6 +73,39 @@
 
 ![component h](https://user-images.githubusercontent.com/46989137/53120153-33537a80-3577-11e9-8465-0ba47044253e.PNG)
 
+### System Interaction details table
+
+|              |Sub System 1|         |
+|-------------|--------|------------|
+|             |Sub System 2|Sub System 3|Sub System 4|
+|Energy Interaction|Yes|Yes|yes|
+|Data Interaction|Yes|No|Yes|
+|Material Interaction|No|No|No|
+|spatial Interaction|Yes|Yes|Yes|
+
+|              |Sub System 2|         |
+|-------------|--------|------------|
+|             |Sub System 1|Sub System 3|Sub System 4|
+|Energy Interaction|No|Yes|yes|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|No|No|No|
+|spatial Interaction|No|Yes|No|
 
 
+|              |Sub System 3|         |
+|-------------|--------|------------|
+|             |Sub System 1|Sub System 2|Sub System 4|
+|Energy Interaction|Yes|Yes|yes|
+|Data Interaction|Yes|Yes|No|
+|Material Interaction|No|No|No|
+|spatial Interaction|Yes|Yes|Yes|
+
+
+|              |Sub System 4|         |
+|-------------|--------|------------|
+|             |Sub System 1|Sub System 2|Sub System 3|
+|Energy Interaction|Yes|Yes|yes|
+|Data Interaction|No|Yes|No|
+|Material Interaction|No|No|No|
+|spatial Interaction|Yes|Yes|Yes|
 
