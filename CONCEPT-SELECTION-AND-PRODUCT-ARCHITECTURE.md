@@ -57,7 +57,8 @@
 
 
 # Identified list of subsystems
-
+|Sub Systems|Members involved|
+|------------|-----------|
 1.MOVEMENT AND OBSTACLE DETECTION - AMAN\
 2.SEED SOWING  - ANJANA, ANKIT\
 3.DIGGING AND SEED COVERING - ABHIMALYA
@@ -80,15 +81,15 @@
 |             |Sub System 2|Sub System 3|
 |Energy Interaction|Yes|Yes|
 |Data Interaction|Yes|No|
-|Material Interaction|No|Yes|
-|spatial Interaction|Yes|Yes|
+|Material Interaction|No|No|
+|spatial Interaction|No|Yes|
 
 ## Explanation
  The interaction here is between Movement and Obstacle detection and other two sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.
-2. There is data interaction in seed processing since it accepts the input to start and seeds are input and process continues  and also there is data interaction between user movement and obstacle detection.
-3. There is material interaction between movement and obstacle and covering since if an obstacle is found the digger and sower will raise up.
-4. There is  movement of robot during the working of all sub systems hence there is spatial interaction among all the sub systems.
+2. There is data interaction in obstacle detection and seed sowing since if obstacle is detected,system alerts and seed dropping is stopped.
+3. There is no  material interaction between movement and obstacle and digging and covering.
+4. There is no spatial interaction between movement,obstacle detection and seed sowing since there are no connected parts,but there is spatial interaction among movement,obstacle detection and digging and seed covering since when obstacle is detected the tiller and the cow plow move up.
 
 
 |              |Sub System 2|         |     
@@ -97,7 +98,7 @@
 |Energy Interaction|Yes|Yes|
 |Data Interaction|Yes|Yes|
 |Material Interaction|No|No|
-|spatial Interaction|No|Yes|
+|spatial Interaction|No|No|
 
 ## Explanation
  The interaction here is between seed Sowing  and other two sub systems.
@@ -112,7 +113,7 @@
 |Energy Interaction|Yes|Yes|
 |Data Interaction|Yes|Yes|
 |Material Interaction|No|No|
-|spatial Interaction|Yes|Yes|
+|spatial Interaction|Yes|No|
 
 ## Explanation
  The interaction here is between Digging and seed covering and other two sub systems.
