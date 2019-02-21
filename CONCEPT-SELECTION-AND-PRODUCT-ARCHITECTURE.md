@@ -60,7 +60,7 @@
 
 1.MOVEMENT AND OBSTACLE DETECTION - AMAN\
 2.SEED SOWING  - ANJANA, ANKIT\
-3.DIGGING AND SEED COVERING - ABHIMALYA\
+3.DIGGING AND SEED COVERING - ABHIMALYA
 
 
 ### Functional tree and Component Hierarchy
@@ -91,13 +91,13 @@
 4. There is  movement of robot during the working of all sub systems hence there is spatial interaction among all the sub systems.
 
 
-|              |Sub System 2|         |     |
-|-------------|--------|------------|-------|
-|             |Sub System 1|Sub System 3|Sub System 4|
-|Energy Interaction|Yes|Yes|yes|
-|Data Interaction|Yes|Yes|No|
-|Material Interaction|No|No|No|
-|spatial Interaction|No|Yes|No|
+|              |Sub System 2|         |     
+|-------------|--------|------------|
+|             |Sub System 1|Sub System 3|
+|Energy Interaction|Yes|Yes|
+|Data Interaction|Yes|Yes|
+|Material Interaction|No|No|
+|spatial Interaction|No|Yes|
 
 ## Explanation
  The interaction here is between seed processing and other three sub systems.
@@ -121,21 +121,5 @@
 3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.
 4. There is  movement of robot during the working of all sub systems hence there is spatial interaction among all the sub systems.
 
-
-
-|              |Sub System 4|         |            
-|-------------|--------|------------|
-|             |Sub System 1|Sub System 2|
-|Energy Interaction|Yes|Yes|
-|Data Interaction|No|Yes|
-|Material Interaction|No|No|
-|spatial Interaction|Yes|Yes|
-
-### Explanation
- The interaction here is between User authentication-2 and other three sub systems.
-1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.
-2. There is data interaction between movement and seed processing  since after sowing seeds and covering the soil it notifies the completion of the process .
-3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.
-4. There is  movement of robot during the working of all sub systems hence there is spatial interaction among all the sub systems.
 
 
