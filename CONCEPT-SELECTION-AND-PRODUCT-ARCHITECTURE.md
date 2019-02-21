@@ -58,10 +58,10 @@
 
 # Identified list of subsystems
 
-1.User authentication-1\
-2.Seed Processing\
-3.Detection of Obstacles\
-4.User authentication-2
+1.MOVEMENT AND OBSTACLE DETECTION - AMAN\
+2.SEED SOWING PART - ANJANA , ANKIT\
+3.DIGGING COVERING - MALYA\
+
 
 ### Functional tree and Component Hierarchy
 
