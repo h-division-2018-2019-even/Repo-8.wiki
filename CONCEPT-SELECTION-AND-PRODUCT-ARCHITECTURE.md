@@ -84,7 +84,7 @@
 |spatial Interaction|Yes|Yes|
 
 ## Explanation
- The interaction here is between User authentication and other three sub systems.
+ The interaction here is between Movement and Obstacle detection and other two sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.
 2. There is data interaction in seed processing since it accepts the input to start and seeds are input and process continues  and also there is data interaction between user movement and obstacle detection.
 3. There is material interaction between movement and obstacle and covering since if an obstacle is found the digger and sower will raise up.
@@ -100,7 +100,7 @@
 |spatial Interaction|No|Yes|
 
 ## Explanation
- The interaction here is between seed processing and other three sub systems.
+ The interaction here is between seed Sowing  and other two sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.
 2. There is data interaction  between movement and seed sowing part since it accepts the input to start and seeds are input and process continues  and also there is data interaction between seed processing and detection of obstacles because during digging if it detects obstacles it would pause and indicate obstacles presence.
 3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.
@@ -115,7 +115,7 @@
 |spatial Interaction|Yes|Yes|
 
 ## Explanation
- The interaction here is between Detection of Obstacles and other three sub systems.
+ The interaction here is between Digging and seed covering and other two sub systems.
 1. The Energy flows through out the whole system ,hence there is energy interaction among all subsystems.
 2. There is data interaction between detection of obstacles and covering since it accepts the input to start and after detecting obstacles alerts about its presence and process continues and also there is data interaction between detection of obstacles and seed processing because during digging if it detects obstacles it would pause and indicate obstacles presence.
 3. There is no material interaction between any sub systems since only seed processing sub system has operations with seeds involved.
