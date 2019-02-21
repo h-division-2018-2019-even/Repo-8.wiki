@@ -53,7 +53,7 @@
 
 ## Clustering of sub-functions 
 
-![subsystems](https://user-images.githubusercontent.com/46989137/53117156-49aa0800-3570-11e9-92a6-46440a397788.PNG)
+![subsystem2](https://user-images.githubusercontent.com/46989137/53160711-83215880-35ee-11e9-89d6-8706340bfca9.PNG)
 
 
 # Identified list of subsystems
