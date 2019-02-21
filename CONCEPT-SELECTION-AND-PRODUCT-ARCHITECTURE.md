@@ -59,9 +59,9 @@
 # Identified list of subsystems
 |Sub Systems|Members involved|
 |------------|-----------|
-1.MOVEMENT AND OBSTACLE DETECTION - AMAN\
-2.SEED SOWING  - ANJANA, ANKIT\
-3.DIGGING AND SEED COVERING - ABHIMALYA
+1.MOVEMENT AND OBSTACLE DETECTION | AMAN|
+2.SEED SOWING  |ANJANA, ANKIT|
+3.DIGGING AND SEED COVERING | ABHIMALYA|
 
 
 ### Functional tree and Component Hierarchy
