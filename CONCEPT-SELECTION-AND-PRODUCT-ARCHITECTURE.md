@@ -29,7 +29,7 @@
 ||User-friendly.|0|Datum|
 ||Portable.|0|Datum|
 ||Rugged in nature.|0|Datum|
-||Semi-automatic.|0|Datum|\
+||Semi-automatic.|0|Datum|
 |2|Interactive.|0|As interactive as Datum|
 ||User-friendly.|0|As user-friendly as Datum|
 ||Portable.|0|As portable as Datum|
