@@ -105,3 +105,5 @@ void loop()
     digitalWrite(13,LOW);
 
   } 
+![image](https://user-images.githubusercontent.com/46926476/56663310-69ba8c80-66c3-11e9-928f-6dd7c776e830.png)
+Subsystem: Soil Digger
