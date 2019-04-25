@@ -80,4 +80,5 @@ void loop()
 }
 ![image](https://user-images.githubusercontent.com/46926476/56721012-a1781180-6761-11e9-8f78-a36b19ed749a.png)
 Funnel arrangement for dropping the seeds
-
+![image](https://user-images.githubusercontent.com/46926476/56721118-d84e2780-6761-11e9-89ca-b9eb827b414e.png)
+Foam disk for valve-like arrangement
