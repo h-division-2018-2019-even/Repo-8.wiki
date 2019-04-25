@@ -99,4 +99,13 @@ void loop()
 Dc motor for controlling the movement
 ![image](https://user-images.githubusercontent.com/46926476/56721294-3713a100-6762-11e9-85cb-5070fdd72c80.png)
 Ultrasonic sensor for detecting obstacles
+## **BILL OF MATERIALS**
+|Slno.|Component|Dimensions/Specification|
+|:-----|:----------|:-----------|
+|01|Base made of foam sheet |300 mm  x 200 mm x 10 mm|
+|02|DC Motor|12V 60 rpm |
+|03|L-clamp|0.5 inch|
+|04|Nuts.|2* 5cm length and  3 mm dia|
+|05|Bolts|3 mm dia|
+|06|Ultrasonic sensor|2cm to 400 cm|
 
