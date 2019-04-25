@@ -4,13 +4,13 @@
 
 **Soil digger**
 
-A cuboidal foam block ( x x ) is selected as a soil digging tool as it is lightweight but strong. Its strength ensures that the digger does not break should any obstacle arises in its path. As it is light in weight it will not interfere with the overall performance of the bot and will not add up much to the weight of the bot and the dc motor used can carry it and dig the soil seamlessly.
+A cuboidal foam block (15 cm x 4.5 cm x 1.6 cm ) is selected as a soil digging tool as it is lightweight but strong. Its strength ensures that the digger does not break should any obstacle arises in its path. As it is light in weight it will not interfere with the overall performance of the bot and will not add up much to the weight of the bot and the dc motor used can carry it and dig the soil seamlessly.
 
 The front end of the foam block is made triangular in shape. Its front edge is made sharp enough to dig the soil. It is fitted to the bot with the help of L clamps.
 
 **Soil coverer**
 
-A ( x ) rectangular sheet metal is chosen as a soil coverer. 2 holes are drilled in it to fit it to the back of the bot through nuts and bolts.
+A (14.6 cm x 9 cm ) rectangular sheet metal is chosen as a soil coverer. 2 holes are drilled in it to fit it to the back of the bot through nuts and bolts.
 
 Reasons:
 
