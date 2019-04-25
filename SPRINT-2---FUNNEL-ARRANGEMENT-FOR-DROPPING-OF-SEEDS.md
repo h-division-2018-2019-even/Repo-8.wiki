@@ -89,7 +89,7 @@ Foam disk for valve-like arrangement
 |:-----|:----------|:-----------|
 |01|Plastic Funnel|7 cm dia 6.8 cm length|
 |02|Foam disk|7 cm dia|
-|03|Stepper motor|-|
-|04|Nuts.|3* 5cm length and  4 mm dia|
+|03|Stepper motor|Rated Voltage: 5V DC, Number of Phases: 4|
+|04|Nuts.|4* 5 mm dia and 6*  4 mm dia|
 |05|Bolts|4 mm dia|
 |06|Foam board support|14.2 cm X 7.2 cm X 0.01 cm|
