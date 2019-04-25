@@ -40,7 +40,7 @@ The digger will till the soil as the bot moves while the soil coverer will cover
 
 const int stepsPerRevolution = 200; 
 
- // change this to fit the number of steps per revolution
+// change this to fit the number of steps per revolution
 
 // for our motor
 
@@ -80,5 +80,7 @@ void loop()
 }
 ![image](https://user-images.githubusercontent.com/46926476/56721012-a1781180-6761-11e9-8f78-a36b19ed749a.png)
 Funnel arrangement for dropping the seeds
+![image](https://user-images.githubusercontent.com/46926476/56721430-7e019680-6762-11e9-9f1a-62a3e807e8fe.png)
+Funnel arrangement
 ![image](https://user-images.githubusercontent.com/46926476/56721118-d84e2780-6761-11e9-89ca-b9eb827b414e.png)
 Foam disk for valve-like arrangement
