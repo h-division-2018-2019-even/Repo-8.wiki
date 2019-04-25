@@ -78,4 +78,6 @@ void loop()
 }
 
 }
+![image](https://user-images.githubusercontent.com/46926476/56721012-a1781180-6761-11e9-8f78-a36b19ed749a.png)
+Funnel arrangement for dropping the seeds
 
