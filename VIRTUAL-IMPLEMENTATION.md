@@ -41,4 +41,14 @@
 |  17 |  Lead acid battery | 1 |
 | 18 | Wheel  |  4 | 
 
-  
+# Obstacle Detection and Movement
+
+## 1) 3 D Model
+
+
+## 2) Flowchart
+
+##  3) Circuit Diagram
+
+
+![](![seed](https://user-images.githubusercontent.com/46987980/56720987-91f8c880-6761-11e9-8a1a-8d945457a19c.PNG))
