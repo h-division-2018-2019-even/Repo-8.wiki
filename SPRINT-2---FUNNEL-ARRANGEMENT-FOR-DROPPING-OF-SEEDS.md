@@ -10,7 +10,7 @@ The funnel is fixed to a support made of foam sheet mounted perpendicularly on t
 
 **Valve-like arrangement**
 
-A small disk made of foam sheet of radius (  ) is chosen as a valve for controlling the flow of seeds from the funnel. Required no. of seeds can be dropped at the specified location by controlling the rotation of the disk . The disk is fitted with a stepper motor.
+A small disk made of foam sheet of radius ( 3.5 cm ) is chosen as a valve for controlling the flow of seeds from the funnel. Required no. of seeds can be dropped at the specified location by controlling the rotation of the disk . The disk is fitted with a stepper motor.
 Reasons:
 
 1.Foam sheet is light in weight but strong.
@@ -78,3 +78,4 @@ void loop()
 }
 
 }
+
