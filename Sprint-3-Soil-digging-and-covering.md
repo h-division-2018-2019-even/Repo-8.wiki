@@ -110,3 +110,10 @@ Subsystem: Soil Digger
 ![image](https://user-images.githubusercontent.com/46926476/56663605-1bf25400-66c4-11e9-901c-57e29ef89e33.png)
 Subsystem : Soil coverer
 ## **BILL OF MATERIALS**
+|Slno.|Component|Dimensions|
+|:-----|:----------|:-----------|
+|01|Soil Digger made of foam block|15 cm x 4.5 cm x 1.6 cm|
+|02|Soil coverer made of sheet metal|14.6 cm x 9 cm |
+|03|L-clamp|0.5 inch|
+|04|Nuts.|3* 5cm length and  4 mm dia|
+|05|Bolts|4 mm dia|
