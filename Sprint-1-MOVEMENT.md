@@ -95,4 +95,8 @@ void loop()
 
 ![image](https://user-images.githubusercontent.com/46926476/56663605-1bf25400-66c4-11e9-901c-57e29ef89e33.png)
 
+![image](https://user-images.githubusercontent.com/46926476/56721264-26fbc180-6762-11e9-87d3-5f95eebaa404.png)
+Dc motor for controlling the movement
+![image](https://user-images.githubusercontent.com/46926476/56721294-3713a100-6762-11e9-85cb-5070fdd72c80.png)
+Ultrasonic sensor for detecting obstacles
 
