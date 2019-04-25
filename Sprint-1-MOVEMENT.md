@@ -4,7 +4,7 @@
 
 **Base**
 
-A thin foam sheet ( x x ) is selected as the base of the boy as it is lightweight but strong. Its strength ensures that the base can withstand the weight of all the heavy components placed on it. As it is light in weight it will not interfere with the overall performance of the bot and will not add up much to the weight of the bot and the dc motor used can help it to move forward and dig the soil seamlessly.
+A thin foam sheet (300 mm  x 200 mm x 10 mm ) is selected as the base of the boy as it is lightweight but strong. Its strength ensures that the base can withstand the weight of all the heavy components placed on it. As it is light in weight it will not interfere with the overall performance of the bot and will not add up much to the weight of the bot and the dc motor used can help it to move forward and dig the soil seamlessly.
 
 ## **Interaction aspect details**
 
