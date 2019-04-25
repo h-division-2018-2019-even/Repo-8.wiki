@@ -84,3 +84,12 @@ Funnel arrangement for dropping the seeds
 Funnel arrangement
 ![image](https://user-images.githubusercontent.com/46926476/56721118-d84e2780-6761-11e9-89ca-b9eb827b414e.png)
 Foam disk for valve-like arrangement
+## **BILL OF MATERIALS**
+|Slno.|Component|Dimensions|
+|:-----|:----------|:-----------|
+|01|Plastic Funnel|7 cm dia 6.8 cm length|
+|02|Foam disk|7 cm dia|
+|03|Stepper motor|-|
+|04|Nuts.|3* 5cm length and  4 mm dia|
+|05|Bolts|4 mm dia|
+|06|Foam board support|14.2 cm X 7.2 cm X 0.01 cm|
