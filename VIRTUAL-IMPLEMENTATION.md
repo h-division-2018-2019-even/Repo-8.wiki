@@ -47,6 +47,8 @@
 ![funnelclick](https://user-images.githubusercontent.com/46989137/57203625-51a21180-6fcf-11e9-9cac-f23791f75695.PNG)
 
 ## 2) Flowchart
+![seed (1) (1)](https://user-images.githubusercontent.com/46989137/57203666-a04fab80-6fcf-11e9-9991-5be847ea00c6.jpg)
+
 
 ##  3) Circuit Diagram
 
