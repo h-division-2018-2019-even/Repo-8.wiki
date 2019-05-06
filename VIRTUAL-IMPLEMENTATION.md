@@ -52,3 +52,15 @@
 
 ##  3) Circuit Diagram
 ![Capture](https://user-images.githubusercontent.com/46989137/57203692-e9076480-6fcf-11e9-9af9-83cce9a467b0.PNG)
+
+
+#soil digging and soil coverer
+## 1) 3d model
+  ### i) soil digger
+
+  ### ii) Soil coverer
+ 
+## 2) Flowchart
+
+##  3) Circuit Diagram
+
