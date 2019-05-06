@@ -41,8 +41,7 @@
 |  17 |  Lead acid battery | 1 |
 | 18 | Wheel  |  4 | 
 
-# Obstacle Detection and Movement
-
+# Seed sowing 
 ## 1) 3 D Model
 
 
