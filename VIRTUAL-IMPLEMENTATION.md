@@ -58,9 +58,17 @@
 ## 1) 3d model
   ### i) soil digger
 
+![soildigger](https://user-images.githubusercontent.com/46989137/57203821-c4f85300-6fd0-11e9-9296-3ccf784b43ac.PNG)
+
+
+
   ### ii) Soil coverer
+![soilcoverer](https://user-images.githubusercontent.com/46989137/57203818-c3c72600-6fd0-11e9-812c-68c2a5477af1.PNG)
  
 ## 2) Flowchart
+![Untitled Diagram (4) (1)](https://user-images.githubusercontent.com/46989137/57203793-9aa69580-6fd0-11e9-99c6-4a3e0b4a127d.jpg)
+
 
 ##  3) Circuit Diagram
+![Capture2](https://user-images.githubusercontent.com/46989137/57203831-d9d4e680-6fd0-11e9-979b-24c25e326975.PNG)
 
