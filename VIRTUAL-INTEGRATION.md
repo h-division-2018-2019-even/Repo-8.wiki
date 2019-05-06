@@ -1,3 +1,6 @@
+## 3D model of complete bot
+![bot](https://user-images.githubusercontent.com/46989137/57203887-4223c800-6fd1-11e9-8f72-2a5e711869ec.PNG)
+
 **BILL OF MATERIAL OF FULL SYSTEM**
 
 |Slno.|Component|Dimensions/Specification|
