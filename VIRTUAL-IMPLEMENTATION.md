@@ -53,6 +53,20 @@
 ##  3) Circuit Diagram
 ![Capture](https://user-images.githubusercontent.com/46989137/57203692-e9076480-6fcf-11e9-9af9-83cce9a467b0.PNG)
 
+**BILL OF MATERIAL OF seed sowing**
+
+|Slno.|Component|Dimensions/Specification|
+|:-----|:----------|:-----------|
+|01|L-clamp|0.5 inch|
+|02|Plastic Funnel|7 cm dia 6.8 cm length|
+|03|Foam disk|7 cm dia|
+|04|Stepper motor|Rated Voltage: 5V DC, Number of Phases: 4|
+|05|Nuts.|4* 5 mm dia and 6*  4 mm dia|
+|06|Bolts|4 mm dia|
+|07|Foam board support|14.2 cm X 7.2 cm X 0.01 cm|
+
+
+
 
 #soil digging and soil coverer
 ## 1) 3d model
@@ -71,4 +85,15 @@
 
 ##  3) Circuit Diagram
 ![Capture2](https://user-images.githubusercontent.com/46989137/57203831-d9d4e680-6fd0-11e9-979b-24c25e326975.PNG)
+
+**BILL OF MATERIAL OF FULL SYSTEM**
+
+|Slno.|Component|Dimensions/Specification|
+|:-----|:----------|:-----------|
+|01|Soil Digger made of foam block|15 cm x 4.5 cm x 1.6 cm|
+|02|Soil coverer made of sheet metal|14.6 cm x 9 cm |
+|03|L-clamp|0.5 inch|
+|04|Nuts.|3* 5cm length and  4 mm dia|
+|05|Bolts|4 mm dia|
+
 
