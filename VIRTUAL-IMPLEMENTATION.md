@@ -44,6 +44,7 @@
 # Seed sowing 
 ## 1) 3 D Model
 
+![funnelclick](https://user-images.githubusercontent.com/46989137/57203625-51a21180-6fcf-11e9-9cac-f23791f75695.PNG)
 
 ## 2) Flowchart
 
