@@ -51,6 +51,4 @@
 
 
 ##  3) Circuit Diagram
-
-
-![](![seed](https://user-images.githubusercontent.com/46987980/56720987-91f8c880-6761-11e9-8a1a-8d945457a19c.PNG))
+![Capture](https://user-images.githubusercontent.com/46989137/57203692-e9076480-6fcf-11e9-9af9-83cce9a467b0.PNG)
