@@ -86,7 +86,7 @@
 ##  3) Circuit Diagram
 ![Capture2](https://user-images.githubusercontent.com/46989137/57203831-d9d4e680-6fd0-11e9-979b-24c25e326975.PNG)
 
-**BILL OF MATERIAL OF FULL SYSTEM**
+**BILL OF MATERIAL OF soil digging and soil covering**
 
 |Slno.|Component|Dimensions/Specification|
 |:-----|:----------|:-----------|
